@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Tennis GOAT — Free Tennis Picks Every Day</title>
+<meta name="description" content="The best tennis capper in the market gets you the best tennis picks every day for free. Just click the link.">
+<meta name="theme-color" content="#040604">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Tennis GOAT — Free Tennis Picks Every Day">
+<meta property="og:description" content="The best tennis picks every day for free. Just click the link.">
+<meta property="og:image" content="assets/goat-logo.jpg">
+<link rel="icon" href="assets/favicon.png">
+
+<!-- Meta Pixel Code — The Tennis GOAT -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1484833883459554');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel Code -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #040604;
+    --ink: #f3f6f0;
+    --muted: #9aa596;
+    --green: #5cff47;
+    --green-deep: #2fd11c;
+    --line: rgba(92, 255, 71, .22);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--bg); color: var(--ink); }
+  body {
+    min-height: 100svh;
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  /* ---------- BACKGROUND: tennis court in perspective ---------- */
+  .bg { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+  .bg::before { /* green glow behind the headline */
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(45% 35% at 50% 38%, rgba(92,255,71,.10), transparent 70%),
+      radial-gradient(30% 22% at 50% 12%, rgba(92,255,71,.08), transparent 70%);
+  }
+  .court {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    -webkit-mask-image: linear-gradient(to top, #000 0%, rgba(0,0,0,.7) 45%, transparent 85%);
+            mask-image: linear-gradient(to top, #000 0%, rgba(0,0,0,.7) 45%, transparent 85%);
+    animation: drift 16s ease-in-out infinite alternate;
+  }
+  .court * { fill: none; stroke: var(--line); stroke-width: 2; vector-effect: non-scaling-stroke; }
+  .court .net { stroke: rgba(92,255,71,.35); stroke-dasharray: 4 6; }
+  @keyframes drift { to { transform: translateY(-14px) scale(1.02); } }
+  .grain {
+    position: absolute; inset: 0; opacity: .05; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* ---------- LAYOUT ---------- */
+  .wrap {
+    min-height: 100svh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center;
+    padding: clamp(28px, 5vh, 72px) 20px clamp(32px, 6vh, 80px);
+    max-width: 920px; margin: 0 auto;
+  }
+
+  /* ---------- LOGO ---------- */
+  .logo {
+    position: relative;
+    width: clamp(110px, 15vh, 168px); aspect-ratio: 1;
+    border-radius: 50%;
+    padding: 4px;
+    background: conic-gradient(from 0deg, var(--green), #b7ff9e, var(--green-deep), var(--green));
+    box-shadow: 0 0 0 6px rgba(92,255,71,.08), 0 0 40px rgba(92,255,71,.45), 0 0 90px rgba(92,255,71,.18);
+    animation: ringGlow 3.2s ease-in-out infinite;
+  }
+  .logo img {
+    width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block;
+    border: 2px solid var(--green);
+  }
+  @keyframes ringGlow {
+    50% { box-shadow: 0 0 0 9px rgba(92,255,71,.12), 0 0 55px rgba(92,255,71,.6), 0 0 110px rgba(92,255,71,.25); }
+  }
+
+  .eyebrow {
+    margin-top: 26px;
+    font-weight: 700; font-size: clamp(14px, 1.6vw, 17px);
+    letter-spacing: .36em; text-transform: uppercase;
+    color: var(--green);
+    text-shadow: 0 0 18px rgba(92,255,71,.45);
+    padding-left: .36em; /* optical centering for the letter-spacing */
+  }
+
+  /* ---------- HEADLINE ---------- */
+  h1 {
+    margin-top: clamp(20px, 3.6vh, 44px);
+    font-family: "Anton", Impact, sans-serif; font-weight: 400;
+    text-transform: uppercase;
+    font-size: clamp(40px, min(7.4vw, 8.2vh), 92px);
+    line-height: 1.02; letter-spacing: .005em;
+    text-shadow: 0 4px 30px rgba(0,0,0,.6);
+    text-wrap: balance;
+  }
+  h1 .green {
+    color: var(--green);
+    text-shadow: 0 0 24px rgba(92,255,71,.55), 0 0 60px rgba(92,255,71,.25);
+  }
+
+  .sub {
+    margin-top: clamp(22px, 4vh, 36px);
+    font-size: clamp(19px, 2.2vw, 24px); font-weight: 500;
+    color: var(--muted);
+  }
+
+  /* ---------- CTA ---------- */
+  .cta {
+    position: relative; overflow: hidden;
+    margin-top: clamp(26px, 4.5vh, 40px);
+    width: 100%; max-width: 640px;
+    display: flex; align-items: center; justify-content: center; gap: 18px;
+    padding: clamp(18px, 2.6vh, 26px) 28px;
+    border-radius: 26px;
+    background: linear-gradient(180deg, #7bff69 0%, var(--green) 45%, var(--green-deep) 100%);
+    color: #061004;
+    font-family: "Anton", Impact, sans-serif; font-size: clamp(26px, 3.2vw, 38px);
+    letter-spacing: .02em; text-transform: uppercase;
+    box-shadow:
+      inset 0 1px 0 rgba(255,255,255,.5),
+      0 0 0 1px rgba(92,255,71,.6),
+      0 10px 40px rgba(92,255,71,.45),
+      0 0 90px rgba(92,255,71,.25);
+    transition: transform .2s ease, box-shadow .2s ease;
+    animation: ctaPulse 2.6s ease-in-out infinite;
+  }
+  .cta svg { width: 1.25em; height: 1.25em; flex: none; }
+  .cta::after { /* light sweep */
+    content: ""; position: absolute; top: 0; bottom: 0; left: -40%; width: 30%;
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,.55), transparent);
+    transform: skewX(-20deg);
+    animation: sweep 3.4s ease-in-out infinite;
+  }
+  .cta:hover { transform: translateY(-3px) scale(1.015); }
+  .cta:active { transform: translateY(0) scale(.99); }
+  @keyframes ctaPulse {
+    50% { box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 0 0 1px rgba(92,255,71,.8), 0 12px 55px rgba(92,255,71,.6), 0 0 120px rgba(92,255,71,.35); }
+  }
+  @keyframes sweep { 0%, 55% { left: -40%; } 100% { left: 130%; } }
+
+  .link {
+    margin-top: 22px;
+    font-weight: 700; font-size: clamp(18px, 2vw, 22px);
+    color: var(--green);
+    text-shadow: 0 0 14px rgba(92,255,71,.35);
+    border-bottom: 1px dashed rgba(92,255,71,.35);
+    padding-bottom: 2px;
+  }
+  .link:hover { border-bottom-style: solid; }
+
+  /* ---------- ENTRANCE ---------- */
+  .rise { opacity: 0; transform: translateY(18px); animation: rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+  .d1 { animation-delay: .05s } .d2 { animation-delay: .18s } .d3 { animation-delay: .3s }
+  .d4 { animation-delay: .45s } .d5 { animation-delay: .58s } .d6 { animation-delay: .7s }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+  /* the CTA keeps its own pulse animation, so it fades in via a wrapper */
+  .cta-in { width: 100%; display: flex; justify-content: center; }
+
+  @media (max-width: 600px) {
+    .cta { padding: 22px 20px; border-radius: 22px; gap: 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .rise { opacity: 1; transform: none; animation: none; }
+    .logo, .cta, .cta::after, .court { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <svg class="court" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+        <line x1="279" y1="940" x2="721" y2="177"/>
+        <line x1="1321" y1="940" x2="879" y2="177"/>
+        <line x1="409" y1="940" x2="741" y2="177"/>
+        <line x1="1191" y1="940" x2="859" y2="177"/>
+        <line x1="279" y1="940" x2="1321" y2="940"/>
+        <line x1="721" y1="177" x2="879" y2="177"/>
+        <line x1="629" y1="434" x2="971" y2="434"/>
+        <line x1="726" y1="210" x2="874" y2="210"/>
+        <line x1="800" y1="434" x2="800" y2="210"/>
+        <line x1="800" y1="940" x2="800" y2="880"/>
+        <line x1="800" y1="178" x2="800" y2="177"/>
+        <line class="net" x1="632" y1="278" x2="968" y2="278"/>
+  </svg>
+  <div class="grain"></div>
+</div>
+
+<main class="wrap">
+  <div class="logo rise d1">
+    <img src="assets/goat-logo.jpg" alt="The Tennis GOAT logo" width="168" height="168">
+  </div>
+
+  <div class="eyebrow rise d2">The Tennis Goat</div>
+
+  <h1 class="rise d3">
+    The best tennis capper in the market gets you the best tennis picks every day
+    <span class="green">for free.</span>
+  </h1>
+
+  <p class="sub rise d4">Just click the link.</p>
+
+  <div class="cta-in rise d5">
+    <a class="cta js-discord" href="https://discord.gg/83us84DUz">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>
+      Join the free group
+    </a>
+  </div>
+
+  <a class="link js-discord rise d6" href="https://discord.gg/83us84DUz">discord.gg/83us84DUz</a>
+</main>
+
+<script>
+/* ---------- Meta Pixel funnel events ----------
+   PageView          → page load (in <head>)
+   ViewContent       → 3s on page or first scroll
+   AddToCart         → first hover/touch on a Discord link
+   InitiateCheckout  → click on a Discord link
+   AddPaymentInfo    → click on a Discord link
+   Purchase          → click on a Discord link, right before redirecting to Discord
+   Each event fires at most once per visit, always in funnel order. */
+(function () {
+  var DISCORD_URL = 'https://discord.gg/83us84DUz';
+  var BASE = {
+    content_name: 'The Tennis GOAT - Free Daily Picks',
+    content_category: 'Discord Community',
+    content_ids: ['tennis-goat-discord'],
+    content_type: 'product',
+    value: 0,
+    currency: 'USD'
+  };
+  var fired = {};
+  var visit = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+
+  function track(name) {
+    if (fired[name] || typeof fbq !== 'function') return;
+    fired[name] = true;
+    fbq('track', name, BASE, { eventID: name + '.' + visit });
+  }
+
+  // ViewContent: 3s on page or first scroll
+  var vcTimer = setTimeout(function () { track('ViewContent'); }, 3000);
+  window.addEventListener('scroll', function () { clearTimeout(vcTimer); track('ViewContent'); }, { once: true, passive: true });
+
+  var links = document.querySelectorAll('.js-discord');
+  function intent() { track('ViewContent'); track('AddToCart'); }
+
+  links.forEach(function (a) {
+    a.addEventListener('mouseenter', intent);
+    a.addEventListener('touchstart', intent, { passive: true });
+    a.addEventListener('focus', intent);
+
+    a.addEventListener('click', function (e) {
+      // let ctrl/cmd/middle-click open a new tab normally
+      var newTab = e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1;
+      intent();
+      track('InitiateCheckout');
+      track('AddPaymentInfo');
+      track('Purchase');
+      if (newTab) return;
+      e.preventDefault();
+      // short delay so the pixel requests leave before the page unloads
+      setTimeout(function () { window.location.href = DISCORD_URL; }, 350);
+    });
+  });
+})();
+</script>
+</body>
+</html>
