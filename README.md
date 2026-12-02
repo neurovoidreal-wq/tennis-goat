@@ -1,6 +1,6 @@
 # The Tennis GOAT — Landing Page
 
-Static landing page that sends visitors to the Discord (https://discord.gg/cWpj6V6QJ), with the Meta Pixel (1484833883459554) tracking PageView, ViewContent, AddToCart, InitiateCheckout, AddPaymentInfo and Purchase.
+Static landing page that sends visitors to the Discord (https://discord.gg/d2TXEk4mt6), with the Meta Pixel (1484833883459554) tracking PageView, ViewContent, AddToCart, InitiateCheckout, AddPaymentInfo and Purchase.
 
 ## Deploy
 
