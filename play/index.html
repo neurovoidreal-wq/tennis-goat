@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Tennis GOAT — A Retired Pro’s Tennis Picks, 100% Free">
 <meta property="og:description" content="Every metric. Every day. 100% free. Trust the GOAT.">
-<meta property="og:image" content="/assets/lp/thetennisgoat-logo.png">
+<meta property="og:image" content="/assets/vsl/join-vsl-poster.jpg">
 <link rel="icon" href="/assets/favicon.png">
 
 <!-- Meta Pixel Code — The Tennis GOAT -->
@@ -37,7 +37,7 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></noscript>
 <!-- End Meta Pixel Code -->
 
-<link rel="preload" href="/assets/lp/thetennisgoat-logo.png" as="image">
+<link rel="preload" href="/assets/lp/thetennisgoat-logo-green.webp" as="image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Instrument+Serif:ital@1&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -88,9 +88,13 @@ src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></n
 
   /* ---------- citação ---------- */
   .quote { text-align: left; }
-  .quote blockquote { font: 800 clamp(34px, 5vw, 70px)/1.02 var(--f-display); letter-spacing: -0.04em; max-width: 22ch; text-wrap: balance; }
-  .quote blockquote .soft { color: var(--dim); }
-  .quote figcaption { margin-top: 28px; }
+  .quote blockquote { font: 800 clamp(30px, 4.4vw, 62px)/1.04 var(--f-display); letter-spacing: -0.04em; max-width: 24ch; text-wrap: balance; color: color-mix(in srgb, var(--ink) 34%, transparent); }
+  .quote blockquote .hi { color: var(--accent); text-shadow: 0 0 34px color-mix(in srgb, var(--accent) 30%, transparent); }
+  .thesis { margin-top: clamp(64px, 10vw, 130px); padding-top: clamp(28px, 4vw, 44px); position: relative; }
+  .thesis::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: linear-gradient(90deg, var(--line-2), var(--line-2) 70%, transparent); }
+  .thesis .label { margin-bottom: 22px; }
+  .thesis p { font: 800 clamp(44px, 7.4vw, 116px)/.93 var(--f-display); letter-spacing: -0.05em; text-wrap: balance; max-width: 16ch; }
+  .thesis p .it { display: inline; }
 
   /* ---------- placar comparativo (estilo transmissão) ---------- */
   .board { margin-top: clamp(36px, 5vw, 56px); border-radius: var(--r-lg); overflow: hidden; background: color-mix(in srgb, var(--surface) 70%, transparent); box-shadow: inset 0 0 0 1px var(--line-2); }
@@ -112,19 +116,59 @@ src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></n
   .board-note { margin-top: 30px; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px 60px; align-items: end; }
 
   /* ---------- dentro do discord ---------- */
-  .inside-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 100px); align-items: center; }
-  .phone { width: min(330px, 100%); margin-inline: auto; border-radius: 44px; padding: 10px; background: linear-gradient(160deg, #1b2449, #0a1029);
-    box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), 0 60px 120px -50px rgba(0,0,0,.95); }
-  .screen { border-radius: 35px; overflow: hidden; background: #0f1736; padding: 14px 14px 18px; }
-  .island { width: 92px; height: 26px; border-radius: 14px; background: #000; margin: 0 auto 14px; }
-  .srv { display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,.08); }
-  .srv img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1.5px var(--accent); }
-  .srv b { display: block; font-size: 15px; letter-spacing: -0.01em; }
-  .srv small { display: block; font: 500 11px/1.2 var(--f-mono); color: #5cff47; margin-top: 2px; }
-  .chan { margin-top: 14px; font: 600 13px/1 var(--f-mono); color: #b9c3e6; }
-  .msg { margin-top: 9px; padding: 11px 12px; border-radius: 12px; background: rgba(255,255,255,.055); font-size: 13px; line-height: 1.45; color: #dfe5f7; }
-  .msg b { color: var(--accent); font-weight: 700; }
-  .phone .btn { margin-top: 16px; height: 48px; font-size: 16px; border-radius: 14px; width: 100%; }
+  .inside-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px 48px; flex-wrap: wrap; }
+  .inside-head .lead { max-width: 40ch; }
+  .inside-grid { margin-top: clamp(32px, 5vw, 56px); display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: clamp(28px, 4vw, 56px); align-items: start; }
+
+  /* janela do Discord (cores do tema escuro do Discord) */
+  .dcw { --d-rail: #1e1f22; --d-side: #2b2d31; --d-chat: #313338; --d-hover: #404249; --d-text: #dbdee1; --d-muted: #949ba4; --d-line: rgba(255,255,255,.06);
+    border-radius: 16px; overflow: hidden; background: var(--d-chat); color: var(--d-text); font-family: var(--f-display);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 60px 120px -50px rgba(0,0,0,.95), 0 30px 80px -40px rgba(88,101,242,.45); }
+  .dc-bar { height: 30px; display: flex; align-items: center; gap: 7px; padding: 0 12px; background: var(--d-rail); }
+  .dc-bar i { width: 11px; height: 11px; border-radius: 50%; background: #3a3c41; }
+  .dc-bar b { margin-left: 8px; font: 600 12px/1 var(--f-display); color: var(--d-muted); }
+  .dc-body { display: grid; grid-template-columns: 64px 220px minmax(0, 1fr); height: 600px; }
+  .dc-rail { background: var(--d-rail); display: flex; flex-direction: column; align-items: center; gap: 8px; padding-top: 10px; position: relative; }
+  .dc-rail .home { width: 44px; height: 44px; border-radius: 16px; background: #313338; display: grid; place-items: center; color: #dbdee1; }
+  .dc-rail .home svg { width: 26px; height: 26px; }
+  .dc-rail hr { width: 30px; border: 0; height: 2px; background: #35363c; border-radius: 1px; }
+  .dc-rail .srv { position: relative; }
+  .dc-rail .srv img { width: 44px; height: 44px; border-radius: 15px; object-fit: cover; }
+  .dc-rail .srv::before { content: ""; position: absolute; left: -12px; top: 4px; width: 4px; height: 36px; border-radius: 0 4px 4px 0; background: #fff; }
+  .dc-side { background: var(--d-side); display: flex; flex-direction: column; min-height: 0; }
+  .dc-banner { height: 92px; position: relative; overflow: hidden; background: radial-gradient(80% 120% at 30% 0%, color-mix(in srgb, var(--accent) 40%, #0b1a0b), #0b120b 75%); }
+  .dc-banner img { position: absolute; right: 10px; bottom: 8px; width: 128px; height: auto; }
+  .dc-srvname { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; font: 700 15px/1.2 var(--f-display); color: #f2f3f5; border-bottom: 1px solid rgba(0,0,0,.25); }
+  .dc-srvname svg { width: 16px; height: 16px; color: var(--d-muted); }
+  .dc-chs { padding: 6px 8px; overflow: hidden; flex: 1; }
+  .dc-cat { margin: 16px 6px 4px; font: 700 11.5px/1 var(--f-display); letter-spacing: .02em; text-transform: uppercase; color: var(--d-muted); display: flex; align-items: center; gap: 4px; }
+  .dc-cat::before { content: ""; width: 8px; height: 8px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 2.5 4 5.5 7 2.5' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 2.5 4 5.5 7 2.5' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .dc-ch { display: flex; align-items: center; gap: 6px; height: 32px; padding: 0 8px; border-radius: 6px; font: 500 15px/1 var(--f-display); color: var(--d-muted); }
+  .dc-ch::before { content: "#"; font-size: 19px; font-weight: 400; color: #80848e; width: 16px; text-align: center; }
+  .dc-ch.on { background: var(--d-hover); color: #fff; }
+  .dc-ch.unread { color: #f2f3f5; font-weight: 600; }
+  .dc-chat { display: flex; flex-direction: column; min-height: 0; }
+  .dc-top { height: 48px; flex-shrink: 0; display: flex; align-items: center; gap: 10px; padding: 0 16px; border-bottom: 1px solid rgba(0,0,0,.24); box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+  .dc-top b { font: 700 16px/1 var(--f-display); color: #f2f3f5; display: flex; align-items: center; gap: 6px; }
+  .dc-top b::before { content: "#"; font-size: 22px; font-weight: 400; color: #80848e; }
+  .dc-top span { padding-left: 10px; border-left: 1px solid #3f4147; font-size: 14px; color: var(--d-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dcw .dc-msgs { position: relative; flex: 1; min-height: 0; overflow: hidden; padding: 18px 16px 0; }
+  .dc-msgs::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 190px; background: linear-gradient(to bottom, transparent, var(--d-chat) 62%); pointer-events: none; }
+  .dc-day { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; font: 600 12px/1 var(--f-display); color: var(--d-muted); }
+  .dc-day::before, .dc-day::after { content: ""; flex: 1; height: 1px; background: #3f4147; }
+  .dc-msg { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 16px; }
+  .dc-msg > img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+  .dc-who { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; line-height: 1.3; }
+  .dc-who b { font-weight: 600; font-size: 16px; color: var(--accent); }
+  .dc-tag { display: inline-flex; align-items: center; height: 16px; padding: 0 5px; border-radius: 4px; background: #5865f2; color: #fff; font: 700 10.5px/1 var(--f-display); text-transform: uppercase; }
+  .dc-who time { font-size: 12px; color: var(--d-muted); margin-left: 2px; }
+  .dc-text { margin-top: 4px; font-size: 15.5px; line-height: 1.375; color: var(--d-text); }
+  .dc-text p + p { margin-top: 1.1em; }
+  .dc-text strong { color: #f2f3f5; font-weight: 700; }
+  .dc-input { margin: 0 16px 22px; height: 44px; flex-shrink: 0; border-radius: 8px; background: #383a40; display: flex; align-items: center; gap: 14px; padding: 0 14px; font-size: 15px; color: #6d6f78; }
+  .dc-input i { width: 24px; height: 24px; border-radius: 50%; background: #b5bac1; flex-shrink: 0; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11'/%3E%3Cpath d='M12 7v10M7 12h10' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .dc-join { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 2; height: 48px; padding: 0 20px; font-size: 16px; border-radius: 12px; }
+  .dc-cap { margin-top: 14px; font: 500 12.5px/1.5 var(--f-mono); color: var(--dim); }
   .steps { list-style: none; margin-top: 34px; border-top: 1px solid var(--line-2); }
   .steps li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); }
   .steps .label { align-self: start; padding-top: 4px; }
@@ -147,7 +191,7 @@ src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></n
     .hero-grid, .story-grid, .inside-grid, .real, .board-note { grid-template-columns: minmax(0, 1fr); }
     .story-grid .left { position: static; }
     .pcard { width: min(100%, 380px); }
-    .inside-grid .phone { order: 2; }
+    .dc-body { grid-template-columns: 56px 190px minmax(0, 1fr); height: 560px; }
   }
   @media (max-width: 640px) {
     .hero { padding-top: 20px; }
@@ -164,6 +208,12 @@ src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></n
     .board-head .p { font-size: 13px; }
     .row .lbl { font-size: 14px; }
     .steps li { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .dc-body { grid-template-columns: minmax(0, 1fr); height: 540px; }
+    .dc-rail, .dc-side { display: none; }
+    .dc-bar { display: none; }
+    .dc-top span { display: none; }
+    .dc-text { font-size: 15px; }
+    .dcw { border-radius: 14px; }
   }
 </style>
 </head>
@@ -181,7 +231,7 @@ src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></n
 
 <header class="hdr">
   <div class="wrap">
-    <a class="brand" href="#top"><img class="wm" src="/assets/lp/thetennisgoat-logo.png" alt="The Tennis GOAT" width="65" height="38"></a>
+    <a class="brand" href="#top"><img class="wm" src="/assets/lp/thetennisgoat-logo-green.webp" alt="The Tennis GOAT" width="65" height="38"></a>
     <a class="btn btn-sm btn-discord" data-local="nav" href="https://discord.gg/ebPhRDCAAM"><svg class="dc"><use href="#dc"/></svg>Join free</a>
   </div>
 </header>
@@ -218,7 +268,7 @@ src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></n
           <div class="sheen" aria-hidden="true"></div>
           <div class="top">
             <div class="meta"><span>Player profile</span><b>#TrustTheGOAT</b></div>
-            <img class="logo" src="/assets/lp/thetennisgoat-logo.png" alt="The Tennis GOAT" width="1000" height="589">
+            <img class="logo" src="/assets/lp/thetennisgoat-logo-green.webp" alt="The Tennis GOAT" width="1000" height="589">
           </div>
           <dl>
             <div><dt>Status</dt><dd>Retired pro</dd></div>
@@ -298,10 +348,11 @@ src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></n
   <section class="band quote scene">
     <div class="bgx" aria-hidden="true"><svg class="seam" viewBox="0 0 1600 700" preserveAspectRatio="none"><path d="M-60 640 C 360 640 440 70 800 70 C 1160 70 1240 640 1660 640"/><path class="s2" d="M-60 612 C 352 612 432 44 800 44 C 1168 44 1248 612 1660 612"/></svg></div>
     <div class="wrap">
-    <figure>
-      <blockquote>Tennis is one of those sports where the numbers only tell part of the story. <span class="soft">There’s a lot that happens between the lines,</span> and you only see it if you’ve been <span class="it">inside the game.</span></blockquote>
-      <figcaption class="label">Stats and analysis are valuable, but deep knowledge from experience often sees what data can’t.</figcaption>
-    </figure>
+    <blockquote>Tennis is one of those sports where the numbers only tell part of the story. <span class="hi">There’s a lot that happens between the lines,</span> and you only see it if you’ve been inside the game.</blockquote>
+    <div class="thesis">
+      <div class="label">The edge</div>
+      <p>Stats and analysis are valuable, but deep knowledge from experience <span class="it">often sees what data can’t.</span></p>
+    </div>
   </div>
   </section>
 
@@ -335,28 +386,69 @@ src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></n
   <section class="band scene">
     <div class="bgx" aria-hidden="true"><div class="screenlight"></div></div>
     <div class="wrap">
-    <div class="inside-grid">
-      <div class="phone" aria-hidden="true">
-        <div class="screen">
-          <div class="island"></div>
-          <div class="srv"><img src="/assets/goat-logo.jpg" alt="" width="38" height="38"><div><b>The Tennis Goat</b><small>● 100% free · online</small></div></div>
-          <div class="chan"># daily-reads</div>
-          <div class="msg"><b>The read</b> · Player A vs Player B<br>Why: fatigue + serve hold.</div>
-          <div class="msg"><b>Analysis</b> · Surface, form, head to head.</div>
-          <div class="msg"><b>Prediction</b> · A in 3 · confidence high</div>
-          <div class="chan"># analysis</div>
-          <div class="chan"># predictions</div>
-          <a class="btn btn-discord" data-local="celular" href="https://discord.gg/ebPhRDCAAM" tabindex="-1">Join free</a>
-        </div>
-      </div>
+    <div class="inside-head">
       <div>
         <div class="label">Inside my free Discord</div>
         <h2 class="display h2" style="margin-top:18px">All my best picks, <span class="it">every day.</span></h2>
-        <ol class="steps">
+      </div>
+      <p class="lead">This is the first thing you’ll read when you get in. Straight from me, in the #welcome channel.</p>
+    </div>
+    <div class="inside-grid">
+      <div>
+        <div class="dcw" aria-label="Preview of The Tennis Goat Discord server">
+          <div class="dc-bar" aria-hidden="true"><i></i><i></i><i></i><b>Discord</b></div>
+          <div class="dc-body">
+            <nav class="dc-rail" aria-hidden="true">
+              <span class="home"><svg><use href="#dc"/></svg></span>
+              <hr>
+              <span class="srv"><img src="/assets/goat-logo.jpg" alt="" width="44" height="44"></span>
+            </nav>
+            <aside class="dc-side" aria-hidden="true">
+              <div class="dc-banner"><img src="/assets/lp/thetennisgoat-logo-green.webp" alt="" width="1000" height="589"></div>
+              <div class="dc-srvname">The Tennis Goat<svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <div class="dc-chs">
+                <div class="dc-cat">Start here</div>
+                <div class="dc-ch on">welcome</div>
+                <div class="dc-ch">rules</div>
+                <div class="dc-cat">The Goat</div>
+                <div class="dc-ch unread">announcements</div>
+                <div class="dc-ch unread">picks</div>
+                <div class="dc-ch">analysis</div>
+                <div class="dc-cat">Community</div>
+                <div class="dc-ch">general</div>
+              </div>
+            </aside>
+            <section class="dc-chat">
+              <header class="dc-top"><b>welcome</b><span>Start here. Read this first.</span></header>
+              <div class="dc-msgs">
+                <div class="dc-day">Pinned message</div>
+                <article class="dc-msg">
+                  <img src="/assets/goat-logo.jpg" alt="" width="40" height="40">
+                  <div>
+                    <div class="dc-who"><b>The Tennis GOAT</b><span class="dc-tag">Goat</span><time>Pinned</time></div>
+                    <div class="dc-text">
+                      <p><strong>‼️What’s up my people‼️</strong></p>
+                      <p>WELCOME to my discord and I’m truly glad you’re here. 🤝</p>
+                      <p>For those who don’t know me yet, I am a retired professional tennis player and I’ve been betting for 6 years after retiring from the tour… I only started sharing with the public after I validated my strategy and analysis. I want to show you it’s possible to make money in this market and help more people win like I do.</p>
+                      <p>I know how much court speed/surface, ball brand, or even humidity/altitude can DRASTICALLY CHANGE how a player will perform. That’s why my approach to tennis betting is different, it’s not just an “educated guess”.</p>
+                      <p>Tennis is one of those sports where the numbers only tell part of the story…</p>
+                    </div>
+                  </div>
+                </article>
+                <a class="btn dc-join btn-discord" data-dock-hide data-local="discord-preview" href="https://discord.gg/ebPhRDCAAM"><svg class="dc"><use href="#dc"/></svg>Join to read the rest</a>
+              </div>
+              <div class="dc-input" aria-hidden="true"><i></i>Message #welcome</div>
+            </section>
+          </div>
+        </div>
+      </div>
+      <div>
+        <ol class="steps" style="margin-top:0">
           <li><span class="label">The read</span><div><b>Which match, and why.</b><p>Fatigue, serve hold, the details that matter before the first ball.</p></div></li>
           <li><span class="label">The analysis</span><div><b>Surface, form, head to head.</b><p>Everything that happens between the lines, explained.</p></div></li>
           <li><span class="label">The prediction</span><div><b>The pick, with my confidence.</b><p>So you know how strongly I feel about each one.</p></div></li>
         </ol>
+        <div style="margin-top:28px" data-dock-hide><a class="btn btn-block btn-discord" data-local="discord" href="https://discord.gg/ebPhRDCAAM"><svg class="dc"><use href="#dc"/></svg>Join the free group<svg class="ar"><use href="#ar"/></svg></a></div>
       </div>
     </div>
   </div>
@@ -384,7 +476,7 @@ src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></n
   <section class="band final scene">
     <div class="bgx" aria-hidden="true"><div class="lights"></div><div class="mesh"></div></div>
     <div class="wrap">
-    <img class="wordmark" src="/assets/lp/thetennisgoat-logo.png" alt="The Tennis GOAT" width="1000" height="589">
+    <img class="wordmark" src="/assets/lp/thetennisgoat-logo-green.webp" alt="The Tennis GOAT" width="1000" height="589">
     <h2 class="display h2">Join a growing <span class="it">community.</span></h2>
     <p class="lead">One that takes this very seriously. People who love the game, respect the grind, and understand the difference between guessing and predicting. Let’s keep striving for more.</p>
     <div class="cta" data-dock-hide>
