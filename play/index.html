@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en" class="theme-play">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V5KJT60M5K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-V5KJT60M5K');
+</script>
+<title>The Tennis GOAT — A Retired Pro’s Picks</title>
+<meta name="description" content="I’m a retired professional tennis player sharing my best tennis picks every day inside a 100% free Discord. Trust the GOAT.">
+<meta name="theme-color" content="#001033">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Tennis GOAT — A Retired Pro’s Tennis Picks, 100% Free">
+<meta property="og:description" content="Every metric. Every day. 100% free. Trust the GOAT.">
+<meta property="og:image" content="/assets/lp/thetennisgoat-logo.png">
+<link rel="icon" href="/assets/favicon.png">
+
+<!-- Meta Pixel Code — The Tennis GOAT -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1484833883459554');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1484833883459554&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel Code -->
+
+<link rel="preload" href="/assets/lp/thetennisgoat-logo.png" as="image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Instrument+Serif:ital@1&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lp/base.css">
+<style>
+  /* ---------- topo ---------- */
+  .hero { position: relative; padding-block: clamp(32px, 6vh, 72px) clamp(64px, 10vw, 130px); }
+  .hero-in { position: relative; }
+  .card-area { position: relative; }
+  .card-area::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: -34px; height: 40px; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(0,0,0,.55), transparent 70%); z-index: -1; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+  .hero .h1 { margin-top: 20px; }
+  .hero .lead { margin-top: 26px; }
+  .hero .cta { margin-top: 34px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 26px; }
+  .hero .micro { margin-top: 18px; }
+
+  /* cartão do jogador (a peça visual do topo) */
+  .card-area { display: flex; justify-content: center; }
+  .pcard { position: relative; width: min(100%, 430px); border-radius: 30px; overflow: hidden;
+    background: linear-gradient(165deg, #0b3289 0%, #04205c 45%, #021645 100%);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.14), inset 0 1px 0 rgba(255,255,255,.22), 0 60px 120px -50px rgba(0,0,0,.9), 0 30px 60px -40px rgba(47,98,255,.6);
+    transform-style: preserve-3d; will-change: transform; }
+  .pcard .top { position: relative; padding: 26px 26px 8px; }
+  .pcard .top::before { content: ""; position: absolute; inset: 0; background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.04) 0 1px, transparent 1px 56px),
+      radial-gradient(70% 60% at 50% 30%, rgba(255,242,0,.22), transparent 70%); }
+  .pcard .meta { position: relative; display: flex; justify-content: space-between; font: 500 12px/1 var(--f-mono); color: var(--muted); }
+  .pcard .meta b { color: var(--accent); font-weight: 600; }
+  .pcard .logo { position: relative; width: 100%; height: auto; margin: 14px auto 6px; filter: drop-shadow(0 18px 30px rgba(0,0,0,.45)); }
+  .pcard dl { position: relative; margin: 0 26px; border-top: 1px solid var(--line-2); }
+  .pcard dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .pcard dt { font: 500 12.5px/1.3 var(--f-mono); color: var(--muted); }
+  .pcard dd { font: 700 17px/1.2 var(--f-display); letter-spacing: -0.02em; text-align: right; font-variant-numeric: tabular-nums; }
+  .pcard dd.y { color: var(--accent); }
+  .pcard .foot { position: relative; display: flex; align-items: center; justify-content: space-between; padding: 16px 26px 22px; font: 500 12px/1 var(--f-mono); color: var(--dim); }
+  .pcard .foot i { font-style: normal; color: var(--accent); }
+  .pcard .sheen { position: absolute; inset: -40%; pointer-events: none; background: radial-gradient(35% 35% at 50% 50%, rgba(255,255,255,.12), transparent 70%); mix-blend-mode: screen; }
+
+  /* ---------- história ---------- */
+  .story-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 100px); align-items: start; }
+  .story-grid .left { position: sticky; top: calc(var(--hdr) + 40px); }
+  .story-grid .h2 { margin-top: 18px; }
+  .story .facts { margin-top: 44px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .story .fact .big { margin-top: 10px; font-size: clamp(42px, 4.6vw, 60px); }
+  .story .fact .h3 { margin-top: 0; }
+  .story .copy:first-child { color: var(--ink); font-size: clamp(20px, 2vw, 25px); line-height: 1.45; letter-spacing: -0.015em; }
+  .inline-cta { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+
+  /* ---------- citação ---------- */
+  .quote { text-align: left; }
+  .quote blockquote { font: 800 clamp(34px, 5vw, 70px)/1.02 var(--f-display); letter-spacing: -0.04em; max-width: 22ch; text-wrap: balance; }
+  .quote blockquote .soft { color: var(--dim); }
+  .quote figcaption { margin-top: 28px; }
+
+  /* ---------- placar comparativo (estilo transmissão) ---------- */
+  .board { margin-top: clamp(36px, 5vw, 56px); border-radius: var(--r-lg); overflow: hidden; background: color-mix(in srgb, var(--surface) 70%, transparent); box-shadow: inset 0 0 0 1px var(--line-2); }
+  .board-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1fr); align-items: center; padding: 18px clamp(16px, 3vw, 30px); background: rgba(0,0,0,.18); border-bottom: 1px solid var(--line-2); }
+  .board-head .p { font: 700 clamp(15px, 1.6vw, 20px)/1.2 var(--f-display); letter-spacing: -0.02em; }
+  .board-head .p small { display: block; margin-top: 4px; font: 500 12px/1 var(--f-mono); color: var(--dim); letter-spacing: 0; }
+  .board-head .p.us { text-align: right; color: var(--accent); }
+  .board-head .mid { text-align: center; font: 500 12px/1 var(--f-mono); color: var(--dim); }
+  .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1fr); align-items: center; padding: 16px clamp(16px, 3vw, 30px); }
+  .row + .row { border-top: 1px solid var(--line); }
+  .row .lbl { text-align: center; font-weight: 600; font-size: clamp(14px, 1.4vw, 17px); letter-spacing: -0.01em; color: var(--ink); }
+  .row .them, .row .us { display: flex; align-items: center; gap: 10px; font: 500 13px/1.3 var(--f-mono); }
+  .row .them { color: var(--dim); }
+  .row .us { justify-content: flex-end; color: var(--ink); text-align: right; }
+  .mk { width: 26px; height: 26px; flex-shrink: 0; border-radius: 50%; display: grid; place-items: center; }
+  .mk svg { width: 13px; height: 13px; }
+  .them .mk { box-shadow: inset 0 0 0 1.5px var(--line-2); color: var(--dim); }
+  .us .mk { background: var(--accent); color: var(--accent-ink); }
+  .board-note { margin-top: 30px; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px 60px; align-items: end; }
+
+  /* ---------- dentro do discord ---------- */
+  .inside-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 100px); align-items: center; }
+  .phone { width: min(330px, 100%); margin-inline: auto; border-radius: 44px; padding: 10px; background: linear-gradient(160deg, #1b2449, #0a1029);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), 0 60px 120px -50px rgba(0,0,0,.95); }
+  .screen { border-radius: 35px; overflow: hidden; background: #0f1736; padding: 14px 14px 18px; }
+  .island { width: 92px; height: 26px; border-radius: 14px; background: #000; margin: 0 auto 14px; }
+  .srv { display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .srv img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1.5px var(--accent); }
+  .srv b { display: block; font-size: 15px; letter-spacing: -0.01em; }
+  .srv small { display: block; font: 500 11px/1.2 var(--f-mono); color: #5cff47; margin-top: 2px; }
+  .chan { margin-top: 14px; font: 600 13px/1 var(--f-mono); color: #b9c3e6; }
+  .msg { margin-top: 9px; padding: 11px 12px; border-radius: 12px; background: rgba(255,255,255,.055); font-size: 13px; line-height: 1.45; color: #dfe5f7; }
+  .msg b { color: var(--accent); font-weight: 700; }
+  .phone .btn { margin-top: 16px; height: 48px; font-size: 16px; border-radius: 14px; width: 100%; }
+  .steps { list-style: none; margin-top: 34px; border-top: 1px solid var(--line-2); }
+  .steps li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .steps .label { align-self: start; padding-top: 4px; }
+  .steps b { display: block; font-weight: 700; font-size: 19px; letter-spacing: -0.02em; }
+  .steps p { margin-top: 4px; color: var(--muted); font-size: 16px; line-height: 1.55; }
+
+  /* ---------- real talk ---------- */
+  .real { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(28px, 5vw, 80px); align-items: center; padding: clamp(30px, 5vw, 64px); border-radius: var(--r-lg); box-shadow: inset 0 0 0 1px var(--line-2); background: color-mix(in srgb, var(--bg-2) 80%, transparent); }
+  .real svg { width: 100%; height: auto; }
+
+  /* ---------- final ---------- */
+  .final { text-align: center; }
+  .final .wordmark { width: min(360px, 70vw); height: auto; margin: 0 auto 30px; }
+  .final .h2 { font-size: clamp(46px, 7.6vw, 110px); max-width: 13ch; margin-inline: auto; }
+  .final .lead { margin: 24px auto 0; text-align: center; }
+  .final .cta { margin: 36px auto 0; max-width: 460px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .final .micro { justify-content: center; }
+
+  @media (max-width: 1000px) {
+    .hero-grid, .story-grid, .inside-grid, .real, .board-note { grid-template-columns: minmax(0, 1fr); }
+    .story-grid .left { position: static; }
+    .pcard { width: min(100%, 380px); }
+    .inside-grid .phone { order: 2; }
+  }
+  @media (max-width: 640px) {
+    .hero { padding-top: 20px; }
+    .pcard .top { padding: 20px 20px 4px; }
+    .pcard dl { margin: 0 20px; }
+    .pcard .foot { padding: 14px 20px 18px; }
+    .story .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .story .fact { padding: 18px 10px 4px 0; border-top: 0; }
+    .story .fact + .fact { padding-left: 12px; border-left: 1px solid var(--line); }
+    .story .fact .big { font-size: 36px; }
+    .story .fact .label { font-size: 11px; }
+    .board-head, .row { grid-template-columns: 44px minmax(0, 1fr) 44px; padding-inline: 14px; }
+    .board-head .p small, .row .them span:not(.mk), .row .us span:not(.mk) { display: none; }
+    .board-head .p { font-size: 13px; }
+    .row .lbl { font-size: 14px; }
+    .steps li { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  }
+</style>
+</head>
+<body data-discord="https://discord.gg/ebPhRDCAAM" data-variant="play">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="dc" viewBox="0 0 24 24"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></symbol>
+  <symbol id="ar" viewBox="0 0 20 20"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ok" viewBox="0 0 14 14"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="no" viewBox="0 0 14 14"><path d="M3.5 7h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="sheet" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top"><img class="wm" src="/assets/lp/thetennisgoat-logo.png" alt="The Tennis GOAT" width="65" height="38"></a>
+    <a class="btn btn-sm btn-discord" data-local="nav" href="https://discord.gg/ebPhRDCAAM"><svg class="dc"><use href="#dc"/></svg>Join free</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ================= TOPO ================= -->
+  <section class="hero scene" data-tilt-area>
+    <div class="bgx" aria-hidden="true"><div class="glow"></div><div class="lights"></div><svg class="courtlines" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path class="cl-apron" d="M-8285.0,6210.0L9885.0,6210.0L1175.7,266.4L424.3,266.4Z"/>
+  <path class="cl-inner" d="M-4685.0,6210.0L6285.0,6210.0L1063.1,307.4L536.9,307.4Z"/>
+  <path class="cl-line" d="M-297.0,1250.0L1897.0,1250.0 M536.9,307.4L1063.1,307.4 M-4685.0,6210.0L536.9,307.4 M6285.0,6210.0L1063.1,307.4 M-3315.0,6210.0L602.6,307.4 M4915.0,6210.0L997.4,307.4 M324.6,726.2L1275.4,726.2 M560.6,370.7L1039.4,370.7 M800.0,726.2L800.0,370.7 M800.0,307.4L800.0,311.3"/>
+  <path class="cl-line cl-soft" d="M-8285.0,6210.0L424.3,266.4 M9885.0,6210.0L1175.7,266.4 M424.3,266.4L1175.7,266.4"/>
+  <path class="cl-net" d="M336.9,489.8L336.9,407.0Q800.0,419.0 1263.1,407.0L1263.1,489.8Z"/>
+  <path class="cl-tape" d="M336.9,407.0Q800.0,419.0 1263.1,407.0"/>
+</svg><div class="fade-b"></div></div>
+    <div class="wrap hero-in">
+    <div class="annot" style="left:clamp(18px,4vw,40px); bottom:-72px">1st serve %<b>64.2</b></div>
+    <div class="annot" style="left:calc(clamp(18px,4vw,40px) + 130px); bottom:-72px">break pts saved<b>71%</b></div>
+
+    <div class="hero-grid">
+      <div>
+        <div class="label in in-fade">Welcome. I’m truly glad you’re here.</div>
+        <h1 class="display h1 in" style="--d:40ms">What’s up, <span class="it">my people.</span></h1>
+        <p class="lead in in-soft" style="--d:160ms">For those who don’t know me yet, I’m a <strong>retired professional tennis player</strong>, and I’ve been betting for 6 years since leaving the tour. Now I share all my best picks, every day, inside my <strong>100% free</strong> Discord.</p>
+        <div class="cta in in-soft" style="--d:240ms" data-dock-hide>
+          <a class="btn btn-lg btn-discord" data-local="topo" href="https://discord.gg/ebPhRDCAAM"><svg class="dc"><use href="#dc"/></svg>Join the free group<svg class="ar"><use href="#ar"/></svg></a>
+          <a class="tlink hide-sm" href="#story">Read my story ↓</a>
+        </div>
+        <div class="micro in in-fade" style="--d:320ms"><span>100% free</span><span>Daily tennis picks</span><span>Retired pro</span></div>
+      </div>
+
+      <div class="card-area in" style="--d:120ms; --rise:24px; animation-duration:900ms">
+        <article class="pcard" data-tilt aria-label="The Tennis GOAT profile">
+          <div class="sheen" aria-hidden="true"></div>
+          <div class="top">
+            <div class="meta"><span>Player profile</span><b>#TrustTheGOAT</b></div>
+            <img class="logo" src="/assets/lp/thetennisgoat-logo.png" alt="The Tennis GOAT" width="1000" height="589">
+          </div>
+          <dl>
+            <div><dt>Status</dt><dd>Retired pro</dd></div>
+            <div><dt>Betting since the tour</dt><dd class="num">6 years</dd></div>
+            <div><dt>Edge</dt><dd>Lived the tour</dd></div>
+            <div><dt>Picks</dt><dd>Every day</dd></div>
+            <div><dt>Discord</dt><dd class="y">100% free</dd></div>
+          </dl>
+          <div class="foot"><span>The Tennis GOAT</span><i>● online</i></div>
+        </article>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- ================= HISTÓRIA ================= -->
+  <section class="band story scene" id="story" style="padding-top:0">
+    <div class="bgx" aria-hidden="true"><svg class="corner" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="alley" d="M70 0H86V84H70Z"/><path d="M0 84H100 M86 0V100 M70 0V84 M0 22H70 M0 84V80"/></svg></div>
+    <div class="wrap">
+    <div class="baseline" style="margin-bottom:clamp(56px,8vw,100px)"></div>
+    <div class="story-grid">
+      <div class="left">
+        <div class="label">My story</div>
+        <h2 class="display h2">I’ve lived the <span class="it">grind of the tour.</span></h2>
+      </div>
+      <div>
+        <p class="copy">I only started sharing with the public after I validated my strategy and analysis.</p>
+        <p class="copy">I want to show you it’s possible to make money in this market and help more people win like I do. I’ve played this sport my entire life, I’ve lived the grind of the tour for years and I’ve seen everything one can see regarding the sport of tennis.</p>
+        <div class="facts">
+          <div class="fact"><div class="label">Since the tour</div><div class="big">6<small>years</small></div></div>
+          <div class="fact"><div class="label">The group</div><div class="big">$0</div></div>
+          <div class="fact"><div class="label">New picks</div><div class="big">Daily</div></div>
+        </div>
+        <div class="inline-cta" data-dock-hide>
+          <a class="btn btn-discord" data-local="sobre" href="https://discord.gg/ebPhRDCAAM"><svg class="dc"><use href="#dc"/></svg>Get my picks free<svg class="ar"><use href="#ar"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- ================= HAWK-EYE ================= -->
+  <section class="hawk" data-hawk>
+    <div class="hawk-pin wrap">
+      <div class="hawk-head">
+        <div>
+          <div class="label">Every metric</div>
+          <h2 class="display h2" style="margin-top:16px">It’s not just an <span class="it">“educated guess”.</span></h2>
+        </div>
+        <p class="lead">I know how much court speed and surface, ball brand, or even humidity and altitude can <span class="caps">DRASTICALLY CHANGE</span> how a player will perform.</p>
+      </div>
+      <div class="hawk-fig"><svg viewBox="0 110 1000 520" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+  <path class="hk-surface" d="M20.0,619.8L980.0,619.8L692.1,146.2L307.9,146.2Z"/>
+  <path class="hk-lines" d="M123.7,584.7L876.3,584.7 M337.8,155.2L662.2,155.2 M123.7,584.7L337.8,155.2 M876.3,584.7L662.2,155.2 M217.7,584.7L378.3,155.2 M782.3,584.7L621.7,155.2 M283.6,408.5L716.4,408.5 M359.9,204.4L640.1,204.4 M500.0,408.5L500.0,204.4 M500.0,584.7L500.0,570.3 M500.0,155.2L500.0,158.0"/>
+  <path class="hk-net" d="M256.8,284.6L256.8,240.4Q500.0,246.8 743.2,240.4L743.2,284.6Z"/>
+  <path class="hk-shadow" d="M331.6,601.9 L343.5,582.6 L354.8,564.3 L365.6,546.9 L375.9,530.3 L385.7,514.4 L395.1,499.2 L404.0,484.7 L412.6,470.8 L420.9,457.5 L428.8,444.7 L436.3,432.4 L443.6,420.7 L450.6,409.3 L457.4,398.4 L463.9,387.9 L470.1,377.8 L476.2,368.0 L482.0,358.6 L487.6,349.5 L493.0,340.7 L498.3,332.2 L503.4,324.0 L508.3,316.0 L513.0,308.3 L517.7,300.9 L522.1,293.7 L526.5,286.6 L530.7,279.8 L534.8,273.2 L538.7,266.8 L542.6,260.6 L546.3,254.5 L550.0,248.6 L553.5,242.9 L556.9,237.3 L560.3,231.9 L563.6,226.6 L566.7,221.5 L569.8,216.5 L572.9,211.6 L575.8,206.8 L578.7,202.2 L581.5,197.7 L584.2,193.2 L586.9,188.9 L589.5,184.7 L592.0,180.6 L594.5,176.6"/>
+  <path class="hk-ground" d="M331.6,601.9 L343.5,582.6 L354.8,564.3 L365.6,546.9 L375.9,530.3 L385.7,514.4 L395.1,499.2 L404.0,484.7 L412.6,470.8 L420.9,457.5 L428.8,444.7 L436.3,432.4 L443.6,420.7 L450.6,409.3 L457.4,398.4 L463.9,387.9 L470.1,377.8 L476.2,368.0 L482.0,358.6 L487.6,349.5 L493.0,340.7 L498.3,332.2 L503.4,324.0 L508.3,316.0 L513.0,308.3 L517.7,300.9 L522.1,293.7 L526.5,286.6 L530.7,279.8 L534.8,273.2 L538.7,266.8 L542.6,260.6 L546.3,254.5 L550.0,248.6 L553.5,242.9 L556.9,237.3 L560.3,231.9 L563.6,226.6 L566.7,221.5 L569.8,216.5 L572.9,211.6 L575.8,206.8 L578.7,202.2 L581.5,197.7 L584.2,193.2 L586.9,188.9 L589.5,184.7 L592.0,180.6 L594.5,176.6" fill="none" stroke="none"/>
+  <ellipse class="hk-mark" cx="594.5" cy="176.6" rx="16" ry="5"/>
+  <path class="hk-path" d="M331.6,531.7 L343.5,505.9 L354.8,481.7 L365.6,459.1 L375.9,437.9 L385.7,418.0 L395.1,399.4 L404.0,382.0 L412.6,365.6 L420.9,350.3 L428.8,335.9 L436.3,322.5 L443.6,309.9 L450.6,298.1 L457.4,287.1 L463.9,276.8 L470.1,267.1 L476.2,258.1 L482.0,249.7 L487.6,241.9 L493.0,234.6 L498.3,227.9 L503.4,221.6 L508.3,215.8 L513.0,210.5 L517.7,205.6 L522.1,201.1 L526.5,197.0 L530.7,193.2 L534.8,189.8 L538.7,186.8 L542.6,184.0 L546.3,181.6 L550.0,179.5 L553.5,177.7 L556.9,176.1 L560.3,174.8 L563.6,173.8 L566.7,173.0 L569.8,172.4 L572.9,172.1 L575.8,172.0 L578.7,172.1 L581.5,172.3 L584.2,172.8 L586.9,173.5 L589.5,174.3 L592.0,175.4 L594.5,176.6"/>
+  <path class="hk-path hk-bounce" d="M594.5,176.6 L595.0,171.0 L595.5,166.2 L596.0,162.2 L596.5,158.9 L596.9,156.4 L597.4,154.6 L597.9,153.6 L598.4,153.2 L598.8,153.6 L599.3,154.7 L599.7,156.5 L600.2,158.9"/>
+  <ellipse class="hk-ballshadow" cx="0" cy="0" rx="9" ry="3.2"/>
+  <circle class="hk-ball" cx="0" cy="0" r="8" style="opacity:0"/>
+  <g class="hk-in"><rect x="616.5" y="130.6" width="46" height="28" rx="7"/><text x="639.5" y="150.1" text-anchor="middle">IN</text></g>
+  <g class="hk-pt"><line x1="323.6" y1="527.7" x2="287.6" y2="511.7" stroke="currentColor" stroke-width="1" opacity=".35" vector-effect="non-scaling-stroke"/><circle cx="287.6" cy="511.7" r="14"/><text x="287.6" y="516.2" text-anchor="middle">1</text></g>
+  <g class="hk-pt"><line x1="487.0" y1="228.6" x2="453.0" y2="196.6" stroke="currentColor" stroke-width="1" opacity=".35" vector-effect="non-scaling-stroke"/><circle cx="453.0" cy="196.6" r="14"/><text x="453.0" y="201.1" text-anchor="middle">2</text></g>
+  <g class="hk-pt"><line x1="584.5" y1="180.6" x2="536.5" y2="210.6" stroke="currentColor" stroke-width="1" opacity=".35" vector-effect="non-scaling-stroke"/><circle cx="536.5" cy="210.6" r="14"/><text x="536.5" y="215.1" text-anchor="middle">3</text></g>
+</svg></div>
+      <ol class="hawk-notes">
+        <li><b><span class="k">1</span>Ball brand</b><p>Different balls fly, bounce and wear differently. Players feel it.</p></li>
+        <li><b><span class="k">2</span>Humidity &amp; altitude</b><p>Heavy air or thin air changes how far and fast the ball travels.</p></li>
+        <li><b><span class="k">3</span>Court speed &amp; surface</b><p>Clay, hard, grass. The bounce decides who’s comfortable.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= CITAÇÃO ================= -->
+  <section class="band quote scene">
+    <div class="bgx" aria-hidden="true"><svg class="seam" viewBox="0 0 1600 700" preserveAspectRatio="none"><path d="M-60 640 C 360 640 440 70 800 70 C 1160 70 1240 640 1660 640"/><path class="s2" d="M-60 612 C 352 612 432 44 800 44 C 1168 44 1248 612 1660 612"/></svg></div>
+    <div class="wrap">
+    <figure>
+      <blockquote>Tennis is one of those sports where the numbers only tell part of the story. <span class="soft">There’s a lot that happens between the lines,</span> and you only see it if you’ve been <span class="it">inside the game.</span></blockquote>
+      <figcaption class="label">Stats and analysis are valuable, but deep knowledge from experience often sees what data can’t.</figcaption>
+    </figure>
+  </div>
+  </section>
+
+  <!-- ================= COMPARAÇÃO ================= -->
+  <section class="band scene" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="bgx" aria-hidden="true"><div class="band-dark"></div><div class="spot"></div></div>
+    <div class="wrap">
+    <div class="label">Match stats</div>
+    <h2 class="display h2" style="margin-top:18px; max-width:16ch">Most tipsters have <span class="it">never</span> stepped on a court.</h2>
+
+    <div class="board" role="table" aria-label="Random cappers compared with The GOAT">
+      <div class="board-head" role="row">
+        <div class="p" role="columnheader">Random cappers<small>stats on a screen</small></div>
+        <div class="mid" role="columnheader">vs</div>
+        <div class="p us" role="columnheader">The GOAT<small>retired pro</small></div>
+      </div>
+      <div class="row" role="row"><div class="them" role="cell"><span class="mk"><svg><use href="#no"/></svg></span><span>Never</span></div><div class="lbl" role="cell">Played the tournaments you bet on</div><div class="us" role="cell"><span>On TV, for years</span><span class="mk"><svg><use href="#ok"/></svg></span></div></div>
+      <div class="row" role="row"><div class="them" role="cell"><span class="mk"><svg><use href="#no"/></svg></span><span>No</span></div><div class="lbl" role="cell">Friends still active on the tour</div><div class="us" role="cell"><span>Many</span><span class="mk"><svg><use href="#ok"/></svg></span></div></div>
+      <div class="row" role="row"><div class="them" role="cell"><span class="mk"><svg><use href="#no"/></svg></span><span>Rarely</span></div><div class="lbl" role="cell">Reads surface, ball, air</div><div class="us" role="cell"><span>Every match</span><span class="mk"><svg><use href="#ok"/></svg></span></div></div>
+      <div class="row" role="row"><div class="them" role="cell"><span class="mk"><svg><use href="#no"/></svg></span><span>Guessing</span></div><div class="lbl" role="cell">How the pick is made</div><div class="us" role="cell"><span>Predicting</span><span class="mk"><svg><use href="#ok"/></svg></span></div></div>
+    </div>
+
+    <div class="board-note">
+      <p class="copy">And I’m not saying you can’t do it without playing, but it definitely makes a <span class="caps">HUGE</span> difference. I’ve literally <span class="caps">LIVED</span> the tennis world, and that’s why we stay profitable in the long term <span class="caps">REGARDLESS</span>.</p>
+      <div data-dock-hide><a class="btn btn-discord" data-local="comparacao" href="https://discord.gg/ebPhRDCAAM"><svg class="dc"><use href="#dc"/></svg>I want the GOAT’s picks<svg class="ar"><use href="#ar"/></svg></a></div>
+    </div>
+  </div>
+  </section>
+
+  <!-- ================= DENTRO DO DISCORD ================= -->
+  <section class="band scene">
+    <div class="bgx" aria-hidden="true"><div class="screenlight"></div></div>
+    <div class="wrap">
+    <div class="inside-grid">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="island"></div>
+          <div class="srv"><img src="/assets/goat-logo.jpg" alt="" width="38" height="38"><div><b>The Tennis Goat</b><small>● 100% free · online</small></div></div>
+          <div class="chan"># daily-reads</div>
+          <div class="msg"><b>The read</b> · Player A vs Player B<br>Why: fatigue + serve hold.</div>
+          <div class="msg"><b>Analysis</b> · Surface, form, head to head.</div>
+          <div class="msg"><b>Prediction</b> · A in 3 · confidence high</div>
+          <div class="chan"># analysis</div>
+          <div class="chan"># predictions</div>
+          <a class="btn btn-discord" data-local="celular" href="https://discord.gg/ebPhRDCAAM" tabindex="-1">Join free</a>
+        </div>
+      </div>
+      <div>
+        <div class="label">Inside my free Discord</div>
+        <h2 class="display h2" style="margin-top:18px">All my best picks, <span class="it">every day.</span></h2>
+        <ol class="steps">
+          <li><span class="label">The read</span><div><b>Which match, and why.</b><p>Fatigue, serve hold, the details that matter before the first ball.</p></div></li>
+          <li><span class="label">The analysis</span><div><b>Surface, form, head to head.</b><p>Everything that happens between the lines, explained.</p></div></li>
+          <li><span class="label">The prediction</span><div><b>The pick, with my confidence.</b><p>So you know how strongly I feel about each one.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- ================= REAL TALK ================= -->
+  <section class="wrap" style="padding-bottom:clamp(72px,11vw,150px)">
+    <div class="real">
+      <div>
+        <div class="label">Real talk</div>
+        <h2 class="display h2" style="margin-top:18px; font-size:clamp(34px,4.4vw,60px)"><span class="it">No capper</span> hits everything.</h2>
+        <p class="copy" style="margin-top:20px">Gambling has ups and downs, and <span class="caps">NO CAPPER</span> hits everything. That’s why bankroll control is also a key part of this market, and something I talk about inside the group.</p>
+      </div>
+      <svg viewBox="0 0 520 220" aria-hidden="true">
+        <line x1="0" y1="110" x2="520" y2="110" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="3 7"/>
+        <path d="M0 140 C30 120 44 70 74 84 S118 160 150 128 S196 44 230 66 S272 150 306 112 S352 40 386 58 S430 112 462 84 S500 50 520 56" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+        <g font-family="Geist Mono, ui-monospace, monospace" font-size="12" fill="currentColor" fill-opacity=".55">
+          <text x="0" y="210">ups</text><text x="150" y="210">downs</text><text x="300" y="210">discipline</text><text x="452" y="210">long term</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ================= FINAL ================= -->
+  <section class="band final scene">
+    <div class="bgx" aria-hidden="true"><div class="lights"></div><div class="mesh"></div></div>
+    <div class="wrap">
+    <img class="wordmark" src="/assets/lp/thetennisgoat-logo.png" alt="The Tennis GOAT" width="1000" height="589">
+    <h2 class="display h2">Join a growing <span class="it">community.</span></h2>
+    <p class="lead">One that takes this very seriously. People who love the game, respect the grind, and understand the difference between guessing and predicting. Let’s keep striving for more.</p>
+    <div class="cta" data-dock-hide>
+      <a class="btn btn-lg btn-block btn-discord" data-local="final" href="https://discord.gg/ebPhRDCAAM"><svg class="dc"><use href="#dc"/></svg>Join the free group<svg class="ar"><use href="#ar"/></svg></a>
+      <div class="micro"><span>100% free</span><span>Daily tennis picks</span><span>Retired pro</span></div>
+      <a class="tlink btn-discord" data-local="link" href="https://discord.gg/ebPhRDCAAM">discord.gg/ebPhRDCAAM</a>
+    </div>
+  </div>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <div class="sig">#TrustThe<span class="it">GOAT</span></div>
+  <small>© The Tennis GOAT</small>
+</footer>
+
+<div class="dock" data-dock>
+  <a class="btn btn-block btn-discord" data-local="sticky" href="https://discord.gg/ebPhRDCAAM"><svg class="dc"><use href="#dc"/></svg>Join the free group<svg class="ar"><use href="#ar"/></svg></a>
+</div>
+
+<script src="/assets/lp/site.js" defer></script>
+<script src="/assets/lp/track.js" defer></script>
+</body>
+</html>
